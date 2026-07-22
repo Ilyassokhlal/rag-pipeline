@@ -1,0 +1,60 @@
+Test results:
+
+python .\my_rag.py
+Ingested 37 document chunks.
+
+RAG Pipeline Ready! Ask questions about your documents.
+Type 'quit' to exit.
+
+
+You: What problem do Docker containers solve?
+
+============================================================
+Question: What problem do Docker containers solve?
+============================================================
+
+Retrieved 3 chunks:
+  [1] (dist: 0.4601) docker.txt
+  [2] (dist: 0.6653) docker.txt
+  [3] (dist: 0.8157) docker.txt
+
+Generating answer...
+Docker containers solve the "works on my machine" problem (Source: docker.txt, Chunk Index: 1).
+
+[Generated in 17.7s]
+
+You: How do I deploy a Docker container to AWS?
+
+============================================================
+Question: How do I deploy a Docker container to AWS?
+============================================================
+
+Retrieved 3 chunks:
+  [1] (dist: 0.8420) docker.txt
+  [2] (dist: 1.0787) docker.txt
+  [3] (dist: 1.1722) docker.txt
+
+Generating answer...
+I don't know.
+
+However, based on the information provided (CONTEXT), it mentions that Docker runs the same way regardless of the underlying host system, which could include AWS. But there is no specific guidance on deploying to AWS in the available documents.
+
+[Generated in 7.5s]
+
+You: What's a good recipe for tagine?          
+
+============================================================
+Question: What's a good recipe for tagine?
+============================================================
+
+Retrieved 3 chunks:
+  [1] (dist: 1.7007) rag.txt
+  [2] (dist: 1.7375) sql.txt
+  [3] (dist: 1.7841) rag.txt
+
+Generating answer...
+I don't have enough information to answer that based on the available documents. The provided context only includes text about vector embeddings, relational databases, object-relational mappers, and ORMs, but no recipes or cooking information is mentioned.
+
+[Generated in 8.1s]
+
+You: quit
