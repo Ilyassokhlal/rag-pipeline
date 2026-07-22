@@ -1,0 +1,11 @@
+Docker and Containerization
+
+Docker is a platform for developing, shipping, and running applications inside containers. A container packages an application together with all of its dependencies, libraries, and configuration into a single standardized unit. This solves the common "works on my machine" problem, because the container runs the same way regardless of the underlying host system, whether that is a developer's laptop, a test server, or a production cloud environment.
+
+Containers are often compared to virtual machines, but they work differently. A virtual machine includes a full guest operating system, which makes it heavy and slow to start. A container instead shares the host machine's operating system kernel and isolates only the application and its dependencies, making containers far more lightweight and much faster to launch.
+
+A Docker image is a read-only template used to create containers. Images are built from a Dockerfile, a text file that lists instructions such as choosing a base image, copying files into the image, and running commands to install dependencies. Each instruction creates a layer, and Docker caches these layers so that rebuilding an image after a small change is fast, since unchanged layers are reused.
+
+A running instance of an image is called a container. Developers start a container with the docker run command, list currently running containers with docker ps, and stop a container using docker stop followed by the container's identifier. Because containers are isolated, several can run side by side on the same host without interfering with one another.
+
+For applications made up of several services, Docker Compose defines the entire setup in a single configuration file, typically named docker-compose.yml. This file declares the services, networks, and storage volumes that make up the application. With one command, Docker Compose can start the whole stack together, which is especially useful for applications that combine, for example, a web server, a database, and a cache.

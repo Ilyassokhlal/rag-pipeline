@@ -1,0 +1,11 @@
+SQL and Relational Databases
+
+SQL, which stands for Structured Query Language, is a standardized language for managing and querying data stored in relational databases. A relational database organizes data into tables made up of rows and columns, where each row represents a single record and each column represents a specific attribute of that record. SQL provides a consistent way to create these tables, insert data into them, and retrieve exactly the information a program needs.
+
+The core of SQL is the SELECT statement, which retrieves data from one or more tables. A SELECT query can filter rows using a WHERE clause, sort results with ORDER BY, and limit how many rows come back. These clauses can be combined to answer precise questions, such as finding all customers in a particular city sorted by the date they signed up.
+
+Relational databases become powerful when data is spread across multiple related tables. JOIN operations combine rows from different tables based on a matching column, such as linking an orders table to a customers table through a shared customer identifier. Common join types include inner joins, which return only matching rows, and left joins, which keep all rows from one table even when there is no match in the other.
+
+SQL also supports aggregation, which summarizes many rows into a single value. Functions like COUNT, SUM, and AVG work together with the GROUP BY clause to produce grouped summaries, such as the total sales per region or the number of orders per customer. The HAVING clause filters these grouped results, allowing queries that return only groups meeting a certain condition.
+
+Object-relational mappers, or ORMs, let developers work with relational databases using the objects of their programming language instead of writing raw SQL. In Python, SQLAlchemy is a widely used ORM that maps classes to tables and objects to rows. This approach can make database code more readable and maintainable, while still allowing raw SQL when fine-grained control is needed.

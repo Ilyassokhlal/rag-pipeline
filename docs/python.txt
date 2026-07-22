@@ -1,0 +1,11 @@
+Python Programming Language
+
+Python is a high-level, general-purpose programming language known for its clear, readable syntax and its use of significant indentation to define code blocks. It was created by Guido van Rossum and first released in 1991, with a design philosophy that emphasizes code readability and developer productivity. Python is dynamically typed and garbage-collected, meaning developers do not declare variable types explicitly and do not manage memory manually.
+
+Python supports multiple programming paradigms, including procedural, object-oriented, and functional programming. This flexibility lets developers choose the style that best fits a given problem, whether that means organizing code into classes and objects, composing small pure functions, or writing straightforward top-to-bottom scripts.
+
+One of Python's greatest strengths is its extensive standard library, often described as a "batteries included" approach. The standard library provides built-in modules for tasks such as file handling, working with dates and times, making network requests, parsing JSON, and running tests, so many common tasks can be accomplished without installing extra packages.
+
+Beyond the standard library, Python has a vast ecosystem of third-party packages installable through the package manager pip. Popular libraries include pandas for data analysis, requests for HTTP calls, FastAPI for building web APIs, and SQLAlchemy for working with databases. This ecosystem is a major reason Python is widely used in web development, data science, automation, and artificial intelligence.
+
+Python code is executed by an interpreter, which runs the source code directly rather than compiling it to machine code ahead of time. The most common implementation is CPython, the reference interpreter written in C. Because the interpreter runs line by line, Python is often praised for fast development cycles even though it can be slower at runtime than compiled languages.

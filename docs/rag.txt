@@ -1,0 +1,11 @@
+Retrieval-Augmented Generation
+
+Retrieval-augmented generation, commonly abbreviated as RAG, is a technique that improves the responses of large language models by giving them relevant external information at the time a question is asked. Instead of relying only on the knowledge stored in the model's trained weights, a RAG system retrieves useful documents from a knowledge base and includes them in the prompt, so the model can answer using up-to-date or domain-specific information it was never trained on.
+
+The foundation of most RAG systems is the vector embedding. An embedding model converts a piece of text into a list of numbers, called a vector, that captures the meaning of the text. Texts with similar meanings produce vectors that are close together in this numeric space. A common lightweight embedding model produces vectors with 384 dimensions, offering a good balance between quality and speed.
+
+Before documents can be retrieved, they are usually split into smaller pieces through a process called chunking. Chunking strategies vary, from fixed-size chunks of a set number of characters, to splitting on paragraph boundaries, to grouping a handful of sentences together. Good chunking matters because chunks that are too large add noise to the prompt, while chunks that are too small can lose important context.
+
+The chunks and their embeddings are stored in a vector database, which is optimized for finding the items most similar to a query. ChromaDB is one such database that supports similarity search, metadata filtering, and persistent storage on disk. When a user asks a question, the question is embedded with the same model used for the documents, and the database returns the top matching chunks, often measured by cosine similarity.
+
+The final stage assembles a prompt and generates an answer. The retrieved chunks are combined into a context block, which is placed alongside a system prompt and the user's question. The system prompt typically instructs the model to answer only from the provided context and to cite its sources. This grounding reduces hallucination, because the model is guided to base its answer on retrieved evidence rather than on unsupported guesses.

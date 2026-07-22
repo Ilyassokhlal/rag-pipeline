@@ -1,0 +1,13 @@
+FastAPI Web Framework
+
+FastAPI is a modern web framework for building application programming interfaces with Python. It is designed to be fast to run and fast to develop with, taking advantage of standard Python type hints to provide automatic data validation, serialization, and documentation. FastAPI is built on top of Starlette for the web handling and Pydantic for the data handling, combining both into a developer-friendly package.
+
+A central feature of FastAPI is its use of Pydantic models for request and response data. A developer defines a class with typed fields, and FastAPI automatically validates incoming requests against that model. If a request contains invalid or missing data, FastAPI returns a clear error response with a 422 status code, without the developer having to write manual validation logic.
+
+FastAPI automatically generates interactive API documentation from the code itself. Using the OpenAPI standard, it produces documentation pages that let developers see every endpoint, view the expected inputs and outputs, and even send test requests directly from the browser. This documentation stays in sync with the code because it is derived from the same type hints and models.
+
+Routing in FastAPI is handled through path operations, which connect a URL path and an HTTP method to a Python function. Decorators such as those for GET, POST, PUT, and DELETE mark these functions, and parameters from the path, query string, or request body are passed in as function arguments. This makes the relationship between a URL and the code that handles it easy to follow.
+
+FastAPI has strong support for asynchronous programming using Python's async and await keywords. Asynchronous endpoints allow the server to handle other requests while waiting on slow operations such as database queries or external network calls. This can significantly improve performance for applications that spend a lot of time waiting on input and output rather than on computation.
+
+Security features are also built in, including support for authentication schemes such as JSON Web Tokens. A typical pattern is to create a token endpoint that verifies user credentials and returns a signed token, which protected endpoints then check on each request. FastAPI provides dependency injection tools that make it straightforward to enforce these checks consistently across many routes.

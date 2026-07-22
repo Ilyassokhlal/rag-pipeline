@@ -1,0 +1,11 @@
+Streamlit Application Framework
+
+Streamlit is an open-source Python framework for quickly building interactive web applications, particularly for data science and machine learning projects. Its main appeal is that developers can create a functional web app using only Python, without needing to write HTML, CSS, or JavaScript. This makes it popular for turning data scripts and models into shareable tools with minimal effort.
+
+The defining characteristic of Streamlit is its execution model. Every time a user interacts with a widget, such as clicking a button or moving a slider, Streamlit re-runs the entire script from top to bottom. This simple model makes the code easy to reason about, because the app's state is always the result of running the whole script with the current widget values.
+
+Because the script re-runs on every interaction, ordinary variables are recreated from scratch each time. To persist data across re-runs, Streamlit provides session state, accessed through st.session_state. Developers store values there, typically initializing a key only if it does not already exist, so that information like a running total or a conversation history survives repeated interactions.
+
+Streamlit offers a rich set of widgets and display elements. Input widgets include text inputs, buttons, sliders, checkboxes, and file uploaders, while display functions can render text, tables, charts, images, and more. There are also dedicated elements for building chat interfaces, where messages are commonly stored as a list of dictionaries in session state and re-rendered in a loop on every run.
+
+To keep apps responsive, Streamlit provides caching decorators that avoid repeating expensive work. One decorator caches the return value of functions that produce data, while another caches expensive resources such as machine learning models or database connections so they are created only once and reused across re-runs and user sessions. Proper use of caching is often the key to making a Streamlit app feel fast.
